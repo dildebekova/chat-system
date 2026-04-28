@@ -40,7 +40,7 @@ Follow these steps to run LumiViva Chat locally.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/AngelSPerez/LumiViva-Chat.git
+git clone https://github.com/dildebekova/chat-system.git
 cd LumiViva-Chat
 ```
 
@@ -52,7 +52,7 @@ cd LumiViva-Chat
 - Create a database named `lumiviva_chat`.
 - Import the file `lumiviva_chat.sql` from the project root.
 
-4. Configure database access in `proyect/twin/config.php`:
+4. Configure database access in `project/twin/config.php`:
 
 ```php
 $host = 'localhost';
@@ -63,7 +63,7 @@ $pass = '';
 
 > Adjust the database user and password if your local MySQL setup uses different credentials.
 
-5. Start a local PHP server from the `proyect/twin` folder:
+5. Start a local PHP server from the `project/twin` folder:
 
 ```bash
 php -S localhost:3000
@@ -84,14 +84,14 @@ Use these accounts to test the app quickly:
 
 ## Project Structure
 
-- `proyect/twin/index.html` — login page
-- `proyect/twin/main.html` — main chat interface
-- `proyect/twin/conversation.html` — conversation view
-- `proyect/twin/script.js` — client-side app logic
-- `proyect/twin/styles/` — CSS stylesheets
-- `proyect/twin/api/` — backend API endpoints
-- `proyect/twin/config.php` — database configuration and helpers
-- `proyect/lumiviva_chat.sql` — database schema and seed data
+- `project/twin/index.html` — login page
+- `project/twin/main.html` — main chat interface
+- `project/twin/conversation.html` — conversation view
+- `project/twin/script.js` — client-side app logic
+- `project/twin/styles/` — CSS stylesheets
+- `project/twin/api/` — backend API endpoints
+- `project/twin/config.php` — database configuration and helpers
+- `project/lumiviva_chat.sql` — database schema and seed data
 
 ## Contribution
 
